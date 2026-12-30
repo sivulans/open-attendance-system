@@ -1,0 +1,46 @@
+/* Open Attendance v7.7.3 — external CSS, CSP-safe */
+@media (max-width:850px){
+  html,body{margin:0;max-width:100%;overflow-x:clip}
+  #shell{width:100%;max-width:100%;min-width:0}
+  #shell .workspace{width:100%;max-width:100%;min-width:0;flex:1 1 100%}
+  #shell .topbar{position:sticky!important;top:0!important;z-index:48!important;box-sizing:border-box!important;width:100%!important;min-width:0!important;height:64px!important;min-height:64px!important;padding:8px 14px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:8px!important;background:rgba(5,24,37,.97)!important;border-bottom:1px solid rgba(85,169,202,.22)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+  #shell .topbar .top-left{display:flex!important;align-items:center!important;flex:1 1 auto!important;min-width:0!important;gap:8px!important}
+  #shell .topbar .top-left > div{display:none!important}
+  #shell .topbar #menuToggle{display:inline-flex!important;align-items:center!important;justify-content:center!important;flex:0 0 39px!important;width:39px!important;height:40px!important;min-width:39px!important;border-radius:11px!important;margin:0!important;padding:0!important;background:#18394f!important;color:#e6f4ff!important;border:1px solid #365b70!important;font-size:20px!important}
+  #shell .topbar .gg-dashboard-shortcut{display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:6px!important;flex:0 0 auto!important;max-width:118px!important;min-height:40px!important;padding:0 10px!important;border:1px solid rgba(245,163,72,.55)!important;border-radius:11px!important;background:linear-gradient(110deg,#fb932e,#ffc070)!important;color:#142536!important;font-size:12px!important;line-height:1.1!important;font-weight:800!important;white-space:nowrap!important;box-shadow:0 3px 12px rgba(242,143,43,.15)!important;cursor:pointer}
+  #shell .topbar .gg-dashboard-shortcut svg{width:15px!important;height:15px!important;stroke:currentColor!important;flex:none}
+  #shell .topbar .top-actions{flex:0 0 auto!important;min-width:0!important;gap:7px!important;display:flex!important;align-items:center!important}
+  #shell .topbar .top-actions .theme-select-label{box-sizing:border-box!important;max-width:132px!important;min-width:0!important;margin:0!important}
+  #shell .topbar .top-actions .theme-text{display:none!important}
+  #shell .topbar .top-actions .today-chip,#shell .topbar .top-actions .user-meta{display:none!important}
+  #shell .topbar .top-actions .avatar{width:35px!important;height:35px!important;flex:0 0 35px!important;font-size:12px!important}
+  #shell .content{box-sizing:border-box!important;width:100%!important;max-width:100%!important;min-width:0!important;padding:22px 14px calc(88px + env(safe-area-inset-bottom))!important}
+  #shell .content > .content-head{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:18px!important;margin:0 0 22px!important;min-width:0!important}
+  #shell .content > .content-head > div:first-child{width:100%!important;flex:0 0 auto!important;min-width:0!important}
+  #shell .content > .content-head h1{line-height:1.18!important;margin:0 0 9px!important;font-size:clamp(22px,6vw,29px)!important;overflow-wrap:anywhere!important}
+  #shell .content > .content-head p{font-size:13px!important;line-height:1.6!important;max-width:100%!important;overflow-wrap:anywhere!important}
+  #shell .content > .content-head .head-actions{display:block!important;width:100%!important;min-width:0!important;max-width:100%!important;flex:0 0 auto!important;margin:0!important}
+  #shell .content .employee-action-bar{box-sizing:border-box!important;width:100%!important;max-width:100%!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;justify-content:stretch!important;gap:12px!important;margin:0!important}
+  #shell .content .employee-action-bar button.btn{box-sizing:border-box!important;width:100%!important;min-width:0!important;min-height:48px!important;height:auto!important;max-height:none!important;margin:0!important;padding:12px 8px!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:7px!important;border-radius:12px!important;background:linear-gradient(125deg,#ff983d,#ffc374)!important;color:#15263a!important;border:1px solid #ffbb6c!important;font-size:12px!important;line-height:1.25!important;font-weight:800!important;white-space:normal!important;text-align:center!important;box-shadow:0 7px 15px rgba(229,137,34,.17)!important}
+  #shell .content .employee-action-bar #addEmployee{grid-column:1/-1!important}
+  #shell .content .employee-action-bar button svg{flex:none!important;width:16px!important;height:16px!important}
+  #shell .content .panel{box-sizing:border-box!important;min-width:0!important;max-width:100%!important}
+  #shell .content .panel-header{min-width:0!important;gap:12px!important;flex-wrap:wrap!important}
+  #shell .content .panel-header > div:first-child{min-width:0!important}
+  #shell .content .panel .panel-title{overflow-wrap:anywhere}
+  #shell .content .table-wrap{max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  #shell .content input,#shell .content select,#shell .content textarea{max-width:100%;box-sizing:border-box}
+  #shell .content .report-export-panel .report-date-grid{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:15px!important}
+  #shell .content .report-export-panel .report-date-grid > *{min-width:0!important}
+  #shell .content .report-export-panel .report-date-grid input[type=date]{width:100%!important;max-width:100%!important;min-width:0!important;box-sizing:border-box!important;height:48px!important;min-height:48px!important;max-height:48px!important;font-size:16px!important;line-height:normal!important;padding:0 12px!important}
+  #shell .content .report-export-panel .report-download{width:100%!important;min-height:48px!important;display:flex!important;justify-content:center!important}
+}
+@media(max-width:370px){
+  #shell .topbar{padding:7px 9px!important;gap:4px!important}
+  #shell .topbar .top-left{gap:5px!important}
+  #shell .topbar .gg-dashboard-shortcut{padding:0 7px!important;font-size:11px!important}
+  #shell .topbar .top-actions .theme-select-label{max-width:103px!important}
+  #shell .topbar .top-actions{gap:4px!important}
+  #shell .topbar .top-actions .avatar{width:31px!important;height:31px!important;flex-basis:31px!important}
+  #shell .content{padding-left:11px!important;padding-right:11px!important}
+}

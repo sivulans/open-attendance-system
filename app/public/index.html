@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f7fc">
+  <meta name="description" content="Presensi Open Attendance dengan GPS dan verifikasi wajah, pendaftaran karyawan, pengajuan izin dan cuti.">
+  <title>Open Attendance — Community v0.1.0</title>
+  <link rel="stylesheet" href="/style.css?v=7.9.2">
+  <script src="/app.js?v=0.1.0" defer></script>
+  <link rel="stylesheet" href="/openattendance-mobile-sticky-v7_7_3.css?v=7.7.4">
+  <script defer src="/openattendance-mobile-shortcut-v7_7_3.js?v=7.7.4"></script>
+</head>
+<body>
+  <div id="login" class="login-screen">
+    <div class="login-left">
+      <div class="login-identity"><div class="brand-mark">O<span>✦</span></div><strong>Open Attendance</strong><small>SELF-HOSTED</small></div>
+      <div class="login-hero">
+        <div class="eyebrow light">PRESENSI LEBIH CERDAS</div>
+        <h1>Satu platform.<br>Untuk semua kebutuhan <span>kehadiran.</span></h1>
+        <p>Kelola presensi GPS, selfie, izin, sakit, cuti, dan persetujuan dalam satu aplikasi yang terintegrasi.</p>
+        <div class="hero-points"><div>◉ &nbsp; GPS & selfie</div><div>◉ &nbsp; Multi-perusahaan</div><div>◉ &nbsp; Izin & persetujuan</div></div>
+      </div>
+      <div class="brand-building" aria-hidden="true"><div class="brand-building-sign">OPEN <span>ATTENDANCE</span></div><div class="brand-building-windows"></div></div><div class="hero-footer">Open Attendance • Presensi</div>
+    </div>
+    <div class="login-right">
+      <form id="loginForm" class="login-card">
+        <div class="login-mobile-brand"><div class="brand-mark">O<span>✦</span></div><strong>Open Attendance</strong></div>
+        <div class="login-theme-row"><label class="theme-select-label" for="loginThemeSelect"><span class="theme-glyph" aria-hidden="true">◐</span><span class="theme-text">Tampilan</span><select id="loginThemeSelect" aria-label="Tema tampilan"><option value="system">Ikuti Sistem</option><option value="light">Terang</option><option value="dark">Gelap</option></select></label></div>
+        <div class="eyebrow">SELAMAT DATANG</div>
+        <h2>Masuk ke akun Anda</h2>
+        <p class="muted">Masukkan kode perusahaan dan akun Anda.</p>
+        <label>Kode perusahaan<input required id="company" name="company" value="" autocomplete="organization" placeholder="Kode perusahaan Anda"></label>
+        <label>Username<input required id="username" name="username" placeholder="Username" autocomplete="username"></label>
+        <label>Password<input required type="password" id="password" name="password" placeholder="Masukkan password" autocomplete="current-password"></label>
+        <button type="submit" class="btn primary large full">Masuk ke aplikasi <span>&#8594;</span></button>
+        <div class="login-hint">Karyawan baru dapat masuk setelah Master Admin atau Direktur menyetujui pendaftarannya.</div>
+      </form>
+    </div>
+  </div>
+
+  <div id="shell" class="shell hidden">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand"><button type="button" id="sidebarClose" class="sidebar-close" aria-label="Tutup menu">×</button><div class="brand-mark">O<span>✦</span></div><div><strong>Open Attendance</strong><span>PROFESSIONAL</span></div></div>
+      <div class="tenant-chip"><div class="tenant-avatar" id="tenantInitial">G</div><div><strong id="tenantName">Perusahaan</strong><span id="tenantCode">KODE</span></div><span class="tenant-dots">⌄</span></div>
+      <div class="side-label">MENU UTAMA</div>
+      <nav id="nav" class="nav" aria-label="Navigasi utama"></nav>
+      <div class="sidebar-bottom"><div class="pilot-pill"><span class="dot"></span> Community v0.1.0</div><button id="logout" type="button" class="sidebar-logout">⇥ &nbsp; Keluar akun</button></div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="top-left"><button class="icon-button mobile-only" type="button" id="menuToggle" aria-label="Buka menu">&#9776;</button><div><span class="breadcrumb">Open Attendance / <span id="breadcrumb">Dashboard</span></span><h2 id="topTitle">Dashboard</h2></div></div>
+        <div class="top-actions"><label class="theme-select-label" for="themeSelect"><span class="theme-glyph" aria-hidden="true">◐</span><span class="theme-text">Tema</span><select id="themeSelect" aria-label="Tema tampilan"><option value="system">Ikuti Sistem</option><option value="light">Terang</option><option value="dark">Gelap</option></select></label><span class="today-chip" id="todayChip">—</span><div class="avatar" id="userAvatar">A</div><div class="user-meta"><strong id="userName">Pengguna</strong><span id="userRole">Admin</span></div></div>
+      </header>
+      <main class="content" id="page"></main>
+    </div>
+    <div id="sidebarBackdrop" class="backdrop hidden"></div>
+  </div>
+  <div id="modalRoot" class="hidden"></div>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+</body>
+</html>

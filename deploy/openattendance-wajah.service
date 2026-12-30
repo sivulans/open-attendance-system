@@ -1,0 +1,27 @@
+[Unit]
+Description=OPENATTENDANCE Presensi - verifikasi wajah lokal
+After=network.target
+
+[Service]
+User=openattendance-presensi
+Group=openattendance-presensi
+WorkingDirectory=/opt/openattendance-presensi/current/app
+ExecStart=/usr/bin/python3 -sP /opt/openattendance-presensi/current/app/face_service.py
+Environment=PYTHONPATH=/opt/openattendance-presensi/current/runtime/pydeps PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+Environment=OPENATTENDANCE_FACE_PORT=18765 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+Restart=on-failure
+RestartSec=3
+UMask=0077
+PrivateTmp=true
+PrivateDevices=true
+NoNewPrivileges=true
+ProtectHome=true
+ProtectSystem=strict
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+CapabilityBoundingSet=
+RestrictSUIDSGID=true
+
+[Install]
+WantedBy=multi-user.target

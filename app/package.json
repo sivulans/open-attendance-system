@@ -1,0 +1,13 @@
+{
+  "name": "open-attendance-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hosted attendance management with GPS, face verification and employee registration approval.",
+  "scripts": {
+    "start": "node --experimental-sqlite server.js"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "license": "MIT"
+}

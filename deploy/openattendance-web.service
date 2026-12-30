@@ -1,0 +1,30 @@
+[Unit]
+Description=OPENATTENDANCE Presensi - aplikasi web
+After=network.target openattendance-wajah.service
+Wants=openattendance-wajah.service
+
+[Service]
+User=openattendance-presensi
+Group=openattendance-presensi
+WorkingDirectory=/opt/openattendance-presensi/current/app
+ExecStart=/opt/openattendance-presensi/current/runtime/node /opt/openattendance-presensi/current/app/server.js
+Environment=HOST=127.0.0.1 PORT=3180 OPENATTENDANCE_FACE_PORT=18765
+Environment=OPENATTENDANCE_PYTHON_BIN=/usr/bin/python3 OPENATTENDANCE_BACKUP_CONFIG=/etc/openattendance-presensi/backup.json
+Environment=NODE_ENV=production PYTHONDONTWRITEBYTECODE=1 PYTHONNOUSERSITE=1
+Restart=on-failure
+RestartSec=3
+UMask=0077
+PrivateTmp=true
+PrivateDevices=true
+NoNewPrivileges=true
+ProtectHome=true
+ProtectSystem=strict
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+ReadWritePaths=/var/lib/openattendance-presensi/data
+CapabilityBoundingSet=
+RestrictSUIDSGID=true
+
+[Install]
+WantedBy=multi-user.target
